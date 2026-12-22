@@ -6,3 +6,11 @@ dist
 .vercel
 .env
 .vercel
+
+# Environment secrets (M0.1 security lockdown)
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
